@@ -1,0 +1,324 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 80px; 
+}
+
+
+nav{
+    padding: 15px 50px;
+}
+
+
+.content{
+    background-color: rgb(145, 248, 248);
+    padding: 60px;
+}
+
+.h1{
+    color: rgba(237, 109, 62, 0.921);
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+
+span{
+    color: rgba(237, 109, 62, 0.921);
+}
+
+ul li a{
+    padding-bottom: 5px;
+}
+
+ul li:hover a{
+    border-bottom: 2px solid gray;
+    color: rgba(237, 109, 62, 0.921);
+}
+
+section{
+    padding: 80px 0;
+}
+
+.border{
+    width: 80px;
+    height: 5px;
+    background-color: green;
+    margin: 15px auto 25px; 
+}
+
+.card{
+    margin-top: 30px;
+}
+
+
+.form{
+    padding: 10px 30px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    margin-top: 15px;
+}
+
+
+.besnis,
+.main,
+.office{
+    padding: 20px;
+}
+
+.besnis{
+    border-bottom: 1px solid gray;
+    border-right: 1px solid gray;
+}
+
+.main{
+    border-bottom: 1px solid gray;
+}
+
+.office{
+    border-right: 1px solid gray;
+}
+
+.m{
+    margin: 0;
+}
+
+
+footer{
+    margin-top: 80px;
+}
+
+
+.btntop{
+    height: 50px;
+    width: 50px;
+    position: fixed;
+    bottom: 30px;
+    right: 20px;
+    background: #fff;
+    border: none;
+    cursor: pointer;
+    display: none;
+    border-radius: 50%;
+    z-index: 9999;
+    box-shadow: 0 0 10px rgba(0,0,0,.2);
+}
+
+.btntop i{
+    font-size: 22px;
+    color: #b1afaf;
+}
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+
+    padding: 15px 50px;
+}
+
+.besnis,
+.main,
+.office{
+    min-height: 180px;          
+    padding: 30px 25px;        
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+.besnis{
+    border-right: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+}
+
+.main{
+    border-bottom: 1px solid #ccc;
+}
+
+.office{
+    border-right: 1px solid #ccc;
+}
+
+
+.besnis h3,
+.main h3,
+.office h3,
+.mainn h3{
+    padding: 0 ;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+
+.besnis p,
+.main p,
+.office p,
+.mainn p{
+    margin: 0;
+    font-size: 15px;
+    color: #555;
+}
+.besnis,
+.main,
+.office,
+.mainn{
+    transition: all .3s ease;
+}
+
+.besnis:hover,
+.main:hover,
+.office:hover,
+.mainn:hover{
+    background-color: #f9f9f9;
+}
+
+/* navbar transition */
+nav{
+    transition: all 0.4s ease;
+}
+
+
+nav.scrolled{
+    background-color: rgba(0,0,0,0.85);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+i{
+    color: #000; 
+}
+.btntop i,
+div i{
+    z-index: 10000;
+    
+}
+
+
+
+/* ===== GENERAL FADE-UP ANIMATION ===== */
+body * {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeUp 1s forwards;
+}
+
+/* تأخير متدرج لكل عنصر */
+body *:nth-child(1){ animation-delay: 0.1s; }
+body *:nth-child(2){ animation-delay: 0.2s; }
+body *:nth-child(3){ animation-delay: 0.3s; }
+body *:nth-child(4){ animation-delay: 0.4s; }
+body *:nth-child(5){ animation-delay: 0.5s; }
+body *:nth-child(6){ animation-delay: 0.6s; }
+body *:nth-child(7){ animation-delay: 0.7s; }
+body *:nth-child(8){ animation-delay: 0.8s; }
+body *:nth-child(9){ animation-delay: 0.9s; }
+body *:nth-child(10){ animation-delay: 1s; }
+
+/* Keyframes */
+@keyframes fadeUp{
+    0%{
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== CARDS HOVER ===== */
+.card{
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* ===== FORM BUTTON HOVER ===== */
+.form{
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.form:hover{
+    transform: scale(1.05);
+    background-color: rgba(237,109,62,0.9);
+    color: #fff;
+}
+
+/* ===== SCROLL BUTTON ===== */
+.btntop{
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.btntop:hover{
+    transform: scale(1.1);
+    background: rgba(237,109,62,0.9);
+}
+
+.btntop i{
+    color: #fff;
+    transition: color 0.3s ease;
+}
+
+/* ===== CONTACT BOXES HOVER ===== */
+.besnis, .main, .office{
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.besnis:hover, .main:hover, .office:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+
+body, html {
+    margin: 0;
+    padding: 0;
+}
+
+
+
+
+
+
+
+
+footer i{
+    color: #fff; 
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+
+footer i:hover{
+    color: rgba(237,109,62,0.9);
+}
+
+
+.btntop i{
+    color: rgba(237,109,62,0.9); 
+    font-size: 30px;
+    transition: color 0.3s ease;
+}
+
+
+
+
